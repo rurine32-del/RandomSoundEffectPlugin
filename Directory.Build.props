@@ -1,0 +1,6 @@
+<Project>
+  <!-- ローカル環境の YMM4 インストールフォルダパスを指定 -->
+  <PropertyGroup>
+    <YMM4DirPath>C:\YukkuriMovieMaker_v4</YMM4DirPath>
+  </PropertyGroup>
+</Project>
